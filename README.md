@@ -3,7 +3,9 @@
 A ChatGPT-style AI chat app built in pure Python with **Streamlit**, powered by
 **Google's Gemini API** on the free plan. It runs for ₹0.
 
-🔗 **Live app:** _add your Streamlit Cloud link here after deploying_
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ai-chat-assistant-by-harsh-chugh.streamlit.app/)
+
+🔗 **Live app:** https://ai-chat-assistant-by-harsh-chugh.streamlit.app/
 
 <!-- Add a demo GIF here: record your screen while chatting (e.g. with ScreenToGif),
      save it as demo.gif in this folder, then use: ![Demo](demo.gif) -->
