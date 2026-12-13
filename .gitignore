@@ -1,0 +1,12 @@
+# Secrets: NEVER upload these to GitHub
+.streamlit/secrets.toml
+
+# The private box of libraries (anyone can rebuild it from requirements.txt)
+.venv/
+
+# Python's temporary files
+__pycache__/
+*.pyc
+
+# Claude's local settings for this folder
+.claude/

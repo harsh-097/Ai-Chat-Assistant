@@ -1,0 +1,9 @@
+# Streamlit's built-in theme settings (colours and font for the whole app).
+# This file is safe to upload to GitHub, because it has no secrets in it.
+[theme]
+base = "light"
+primaryColor = "#7C3AED"             # purple: buttons, focus outlines, links
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F0FF" # light lavender: sidebar and input boxes
+textColor = "#1F1B2E"
+font = "sans serif"
